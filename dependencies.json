@@ -10,7 +10,7 @@
     {
       "name": "promt-copywriting",
       "url": "https://github.com/BermanRoman/promt-copywriting.git",
-      "revision": "bb091b6003f836106d09ed2bd5e91a8fb5d961dd",
+      "revision": "55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a",
       "files": ["scripts/loop.py", "docs/loop-tool.md"],
       "purpose": "Опциональный локальный журнал проверок текста; без переноса авторского голоса, workflow и персоны читателя."
     }

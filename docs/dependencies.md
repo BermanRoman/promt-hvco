@@ -29,7 +29,7 @@ git -C prompt-audience-research rev-parse HEAD
 git -C prompt-audience-research status --short --untracked-files=all
 
 git clone https://github.com/BermanRoman/promt-copywriting.git promt-copywriting
-git -C promt-copywriting checkout --detach bb091b6003f836106d09ed2bd5e91a8fb5d961dd
+git -C promt-copywriting checkout --detach 55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a
 git -C promt-copywriting rev-parse HEAD
 git -C promt-copywriting status --short --untracked-files=all
 ```
@@ -81,4 +81,4 @@ python3 ../promt-copywriting/scripts/loop.py status runs/name/text-loop
 
 Журнал хранит версии и отчёты, но не вызывает исполнителей и не доказывает независимость проверки.
 
-Команды отчётов, снимков и лимитов описаны в [справке закреплённой версии журнала](https://github.com/BermanRoman/promt-copywriting/blob/bb091b6003f836106d09ed2bd5e91a8fb5d961dd/docs/loop-tool.md).
+Команды отчётов, снимков и лимитов описаны в [справке закреплённой версии журнала](https://github.com/BermanRoman/promt-copywriting/blob/55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a/docs/loop-tool.md).
