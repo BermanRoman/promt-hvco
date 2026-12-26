@@ -6,7 +6,7 @@
 
 ## Источник исследования
 
-[prompt-audience-research](https://github.com/BermanRoman/prompt-audience-research/tree/375c633fe7bfab7dda333824ea03a44f30debcb4) выдаёт базу знаний о клиенте и, по задаче, каркас смыслов для лендинга; семь отдельных файлов не требуются.
+[prompt-audience-research](https://github.com/BermanRoman/prompt-audience-research/tree/f331446e07802309250d2758cd42627d6b5bc92b) выдаёт базу знаний о клиенте и, по задаче, каркас смыслов для лендинга; семь отдельных файлов не требуются.
 
 Для HVCO важна база: клиент мечты, портрет и большая идея, кастдев, распаковка смыслов, СТП.
 

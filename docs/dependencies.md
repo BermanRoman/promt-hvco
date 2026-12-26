@@ -24,12 +24,12 @@ HVCO не заимствует его авторский голос, workflow и
 
 ```sh
 git clone https://github.com/BermanRoman/prompt-audience-research.git prompt-audience-research
-git -C prompt-audience-research checkout --detach 375c633fe7bfab7dda333824ea03a44f30debcb4
+git -C prompt-audience-research checkout --detach f331446e07802309250d2758cd42627d6b5bc92b
 git -C prompt-audience-research rev-parse HEAD
 git -C prompt-audience-research status --short --untracked-files=all
 
 git clone https://github.com/BermanRoman/promt-copywriting.git promt-copywriting
-git -C promt-copywriting checkout --detach 55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a
+git -C promt-copywriting checkout --detach 13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee
 git -C promt-copywriting rev-parse HEAD
 git -C promt-copywriting status --short --untracked-files=all
 ```
@@ -81,4 +81,4 @@ python3 ../promt-copywriting/scripts/loop.py status runs/name/text-loop
 
 Журнал хранит версии и отчёты, но не вызывает исполнителей и не доказывает независимость проверки.
 
-Команды отчётов, снимков и лимитов описаны в [справке закреплённой версии журнала](https://github.com/BermanRoman/promt-copywriting/blob/55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a/docs/loop-tool.md).
+Команды отчётов, снимков и лимитов описаны в [справке закреплённой версии журнала](https://github.com/BermanRoman/promt-copywriting/blob/13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee/docs/loop-tool.md).

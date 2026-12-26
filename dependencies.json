@@ -3,14 +3,14 @@
     {
       "name": "prompt-audience-research",
       "url": "https://github.com/BermanRoman/prompt-audience-research.git",
-      "revision": "375c633fe7bfab7dda333824ea03a44f30debcb4",
+      "revision": "f331446e07802309250d2758cd42627d6b5bc92b",
       "files": ["audience-research.md", "evidence-contract.md", "README.md"],
       "purpose": "Источник контракта единой базы знаний аудитории; не runtime и не API."
     },
     {
       "name": "promt-copywriting",
       "url": "https://github.com/BermanRoman/promt-copywriting.git",
-      "revision": "55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a",
+      "revision": "13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee",
       "files": ["scripts/loop.py", "docs/loop-tool.md"],
       "purpose": "Опциональный локальный журнал проверок текста; без переноса авторского голоса, workflow и персоны читателя."
     }
